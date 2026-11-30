@@ -12,15 +12,18 @@
 
 ### Loop — AI 광고 협업 및 사전 검수 플랫폼
 
-교육과정 프로젝트 · 기획 및 데이터 설계 / 통합 동작 검증 전
+NVIDIA AI CAMPUS 5인 팀 프로젝트 · 2026.11.25–11.30 · 최종 발표자료 및 배포 웹 주소 확보
 
-광고주와 크리에이터의 캠페인 브리프, 대본, 콘텐츠 검수, 수정 요청 및 승인을 연결하는 AI 서비스입니다.
+광고주와 인플루언서의 기획안·스크립트·영상 검수 및 최종 승인을 12단계 협업 흐름으로 연결하는 AI 서비스입니다.
 
-- 공식 법령 및 업종별 근거 자료의 분류
-- 화장품 광고 위험 유형 7개와 문맥·증빙 기반 검수 기준
-- LLM 및 RAG 기반 검색·판정·수정 제안 구조 설계
+- 개인 담당: 가상 광고 요청서 작성, 화장품 법령 및 판례 분석, 출처·시행일 정리
+- 자료 인벤토리: 검토 항목 76개, 공식 출처 80개, 원문 파일 57개 (자료 정리 규모)
+- 광고 위험 유형 7개, 검수 예시 및 RAG 기반 근거 데이터 구조 설계
+- AI는 근거와 수정 방향을 제안하고 최종 승인은 사람이 담당
 
-**[프로젝트 상세 보기](https://github.com/dong9610-10/dong961010/blob/main/projects/approval-loop/README.md) · [11월 27일 작업 기록](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-27.md)**
+<sub>배포 웹 주소가 공유되었으나 실제 전 기능 실행 및 정량 평가 결과는 미확인입니다.</sub>
+
+**[프로젝트 상세 보기](https://github.com/dong9610-10/dong961010/blob/main/projects/approval-loop/README.md) · [최종 프로젝트 기록](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-30.md) · [법령 데이터 작업 기록](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-27.md)**
 
 ---
 
@@ -81,7 +84,7 @@ AI API와 Python을 활용한 학습 및 구현 실습입니다.
 
 강의 내용, 실습 과정, 오류 해결 및 개선 내용을 날짜별로 기록합니다.
 
-**최근 학습:** [2026-11-27 — Loop AI Advertising Review](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-27.md)
+**최근 학습:** [2026-11-30 — Loop 팀 프로젝트 최종 정리](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-30.md)
 
 **RAG 실습:** 한국어·영어 문서 6개(TXT, PDF, DOCX, CSV, Markdown)를 활용한 챗봇 및 검색 방식 비교. [실습 상세 기록](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-25.md)
 
