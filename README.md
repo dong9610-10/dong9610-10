@@ -51,6 +51,7 @@ AI API와 Python을 활용한 학습 및 구현 실습입니다.
 
 | 실습 | 활용 기술 | 진행 상태 |
 |:---|:---|:---|
+| [AI SHIFT 주식시장 시뮬레이션 봇](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/12/2026-12-04.md) | Node.js, 브라우저 연결, 분기 상태 및 시간 제한 처리 | 개발·실행 기록, 최종 성적 미확인 |
 | [다중 문서 RAG 챗봇](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-25.md) | LangChain, Embedding, ChromaDB, BM25, Hybrid Search | 문서 6개 활용 실습 참여 |
 | [속담 그림 퀴즈](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-23.md#7-속담-그림-퀴즈-25쪽) | Image Generation, Gradio | 실행 확인 · 개선 중 |
 | [그림판 Artist](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-23.md#63-그림판-artist-26쪽) | Vision, Image Generation | 구현 예제 |
@@ -74,7 +75,8 @@ AI API와 Python을 활용한 학습 및 구현 실습입니다.
 | Retrieval-Augmented Generation | Document Loader, Chunking, Embedding, ChromaDB, Kiwi, BM25, Hybrid Search (실습) |
 | AI Advertising Review | 법령 데이터 분류, RAG 근거 검색, 위험 판정 및 평가 설계 |
 | Tool Integration | Function Calling, Requests, JSON Schema, FastMCP, Remote MCP (학습 중) |
-| Development Environment | VS Code, Google Colab, GitHub, Codex |
+| Development Environment | VS Code, Google Colab, GitHub, Codex, Claude Code |
+| Agentic Engineering | Context Engineering, SDD, Harness Engineering (학습) |
 
 ---
 
@@ -84,7 +86,7 @@ AI API와 Python을 활용한 학습 및 구현 실습입니다.
 
 강의 내용, 실습 과정, 오류 해결 및 개선 내용을 날짜별로 기록합니다.
 
-**최근 학습:** [2026-11-30 — Loop 팀 프로젝트 최종 정리](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-30.md)
+**최근 학습:** [2026-12-07 — Harness Engineering](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/12/2026-12-07.md) (학습 진행 중) · [12월 날짜별 기록](https://github.com/dong9610-10/dong961010/tree/main/learning/nvidia-ai-training/2026/12)
 
 **RAG 실습:** 한국어·영어 문서 6개(TXT, PDF, DOCX, CSV, Markdown)를 활용한 챗봇 및 검색 방식 비교. [실습 상세 기록](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-25.md)
 
