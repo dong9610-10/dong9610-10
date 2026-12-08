@@ -86,7 +86,7 @@ AI API와 Python을 활용한 학습 및 구현 실습입니다.
 
 강의 내용, 실습 과정, 오류 해결 및 개선 내용을 날짜별로 기록합니다.
 
-**최근 학습:** [2026-12-07 — Harness Engineering](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/12/2026-12-07.md) (학습 진행 중) · [12월 날짜별 기록](https://github.com/dong9610-10/dong961010/tree/main/learning/nvidia-ai-training/2026/12)
+**최근 학습:** [2026-12-08 — AI SHIFT Card Factory 및 Mars Rover Harness Engineering](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/12/2026-12-08.md) (학습 진행 중) · [12월 날짜별 기록](https://github.com/dong9610-10/dong961010/tree/main/learning/nvidia-ai-training/2026/12)
 
 **RAG 실습:** 한국어·영어 문서 6개(TXT, PDF, DOCX, CSV, Markdown)를 활용한 챗봇 및 검색 방식 비교. [실습 상세 기록](https://github.com/dong9610-10/dong961010/blob/main/learning/nvidia-ai-training/2026/11/2026-11-25.md)
 
